@@ -16,6 +16,8 @@
 | **Structured Extractor** | Invoices, résumés and emails to schema-valid JSON             | Zod schemas, validation-feedback retries                    | [Live](https://ai-portfolio-extractor.vercel.app)      | [`apps/extractor`](apps/extractor)           |
 | **LLM Eval Dashboard**   | Pass rate, latency and cost across prompt-suite runs          | 5 scorers incl. LLM-as-judge, Recharts                      | [Live](https://ai-portfolio-eval-dashboard.vercel.app) | [`apps/eval-dashboard`](apps/eval-dashboard) |
 
+> **Access:** the live demos are currently protected with Vercel Authentication (owner-only). To share them with recruiters, set Deployment Protection to "Standard Protection" in each Vercel project (see [DEPLOYMENT.md](DEPLOYMENT.md#7-deployment-protection)).
+
 Every demo works **without an API key**: it switches to a clearly labelled demo mode, which keeps the demos free to host and lets the tests run deterministically.
 
 ## What a reviewer should look at

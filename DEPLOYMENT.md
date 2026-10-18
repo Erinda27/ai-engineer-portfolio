@@ -85,3 +85,17 @@ All API routes use the **Node.js runtime**: the agent needs `node:dns`, and unpd
 - **Badge still says Demo mode**: the key is missing from that environment (Production vs Preview), or it doesn't start with `sk-ant-`. Redeploy after adding it.
 - **429 errors while testing**: you hit the per-IP rate limit. Raise `RATE_LIMIT_PER_MINUTE`.
 - **Function timeout in the agent**: lower `AGENT_MAX_STEPS` or use `AI_MODEL=claude-haiku-5-5`.
+
+## 7. Deployment protection
+
+The projects currently use **Vercel Authentication for all deployments** (`ssoProtection.deploymentType = "all"`), so only you, logged in to Vercel, can open the production URLs. Visitors are redirected to a Vercel login.
+
+To make the demos public for recruiters while keeping previews private:
+
+- Dashboard: Project → Settings → Deployment Protection → Vercel Authentication → **Standard Protection**, or
+- CLI, once per project:
+
+```bash
+echo '{"ssoProtection":{"deploymentType":"all_except_custom_domains"}}' > sso.json
+vercel api /v9/projects/ai-portfolio-rag-chat -X PATCH --input sso.json
+```
