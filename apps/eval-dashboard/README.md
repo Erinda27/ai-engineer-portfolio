@@ -8,7 +8,7 @@
      (switch the model between runs in live mode), then save a full-page 1280px-wide screenshot as
      apps/eval-dashboard/docs/screenshot.png. -->
 
-**Live demo:** _coming soon_ <!-- replace with your Vercel URL -->
+**Live demo:** [ai-portfolio-eval-dashboard.vercel.app](https://ai-portfolio-eval-dashboard.vercel.app)
 
 ## Features
 

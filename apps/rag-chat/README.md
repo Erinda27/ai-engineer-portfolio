@@ -8,7 +8,7 @@
      ask "How much is the home office stipend?", click a citation chip, then save a 1280×800
      screenshot as apps/rag-chat/docs/screenshot.png. A GIF of the streaming answer works even better. -->
 
-**Live demo:** _coming soon_ <!-- replace with your Vercel URL -->
+**Live demo:** [ai-portfolio-rag-chat.vercel.app](https://ai-portfolio-rag-chat.vercel.app)
 
 ## Features
 

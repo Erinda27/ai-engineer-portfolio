@@ -2,7 +2,7 @@
 
 > Production-minded AI applications: retrieval, agents, structured outputs and evaluation. Every one is tested, deployed and built to fail safely.
 
-**Portfolio site:** _coming soon_ · **LinkedIn:** [your-profile](https://www.linkedin.com/in/your-profile) · **Email:** you@example.com
+**Portfolio site:** [ai-portfolio-site-tau.vercel.app](https://ai-portfolio-site-tau.vercel.app) · **LinkedIn:** [your-profile](https://www.linkedin.com/in/your-profile) · **Email:** you@example.com
 
 <!-- Replace "Your Name", the links above and the live demo URLs below after deploying (see DEPLOYMENT.md). -->
 
@@ -10,11 +10,11 @@
 
 | Project                  | What it shows                                                 | Key tech                                                    | Live demo     | Code                                         |
 | ------------------------ | ------------------------------------------------------------- | ----------------------------------------------------------- | ------------- | -------------------------------------------- |
-| **Portfolio site**       | Fast, accessible, SEO-ready landing page                      | Next.js 16, Tailwind v4, OG images                          | _coming soon_ | [`apps/portfolio`](apps/portfolio)           |
-| **RAG Document Q&A**     | Upload PDFs and get streamed answers with clickable citations | Hybrid BM25 + vector retrieval, AI SDK streaming, unpdf     | _coming soon_ | [`apps/rag-chat`](apps/rag-chat)             |
-| **Research Agent**       | Tool-using agent with a live step-by-step trace               | AI SDK tools, step limits, SSRF-safe fetch, safe calculator | _coming soon_ | [`apps/research-agent`](apps/research-agent) |
-| **Structured Extractor** | Invoices, résumés and emails to schema-valid JSON             | Zod schemas, validation-feedback retries                    | _coming soon_ | [`apps/extractor`](apps/extractor)           |
-| **LLM Eval Dashboard**   | Pass rate, latency and cost across prompt-suite runs          | 5 scorers incl. LLM-as-judge, Recharts                      | _coming soon_ | [`apps/eval-dashboard`](apps/eval-dashboard) |
+| **Portfolio site**       | Fast, accessible, SEO-ready landing page                      | Next.js 16, Tailwind v4, OG images                          | [Live](https://ai-portfolio-site-tau.vercel.app) | [`apps/portfolio`](apps/portfolio)           |
+| **RAG Document Q&A**     | Upload PDFs and get streamed answers with clickable citations | Hybrid BM25 + vector retrieval, AI SDK streaming, unpdf     | [Live](https://ai-portfolio-rag-chat.vercel.app) | [`apps/rag-chat`](apps/rag-chat)             |
+| **Research Agent**       | Tool-using agent with a live step-by-step trace               | AI SDK tools, step limits, SSRF-safe fetch, safe calculator | [Live](https://ai-portfolio-research-agent.vercel.app) | [`apps/research-agent`](apps/research-agent) |
+| **Structured Extractor** | Invoices, résumés and emails to schema-valid JSON             | Zod schemas, validation-feedback retries                    | [Live](https://ai-portfolio-extractor.vercel.app) | [`apps/extractor`](apps/extractor)           |
+| **LLM Eval Dashboard**   | Pass rate, latency and cost across prompt-suite runs          | 5 scorers incl. LLM-as-judge, Recharts                      | [Live](https://ai-portfolio-eval-dashboard.vercel.app) | [`apps/eval-dashboard`](apps/eval-dashboard) |
 
 Every demo works **without an API key**: it switches to a clearly labelled demo mode, which keeps the demos free to host and lets the tests run deterministically.
 

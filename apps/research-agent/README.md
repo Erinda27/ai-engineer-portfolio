@@ -8,7 +8,7 @@
      "Who designed the Eiffel Tower and when was it completed?", expand a tool result,
      and save a 1280×800 screenshot as apps/research-agent/docs/screenshot.png. -->
 
-**Live demo:** _coming soon_ <!-- replace with your Vercel URL -->
+**Live demo:** [ai-portfolio-research-agent.vercel.app](https://ai-portfolio-research-agent.vercel.app)
 
 ## Features
 

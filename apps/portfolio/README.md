@@ -7,7 +7,7 @@
 <!-- To add the screenshot: run `pnpm dev`, open http://localhost:3000, take a full-width
      screenshot (1280×800 works well), save it as apps/portfolio/docs/screenshot.png. -->
 
-**Live demo:** _coming soon_ <!-- replace with your Vercel URL -->
+**Live demo:** [ai-portfolio-site-tau.vercel.app](https://ai-portfolio-site-tau.vercel.app)
 
 ## Features
 

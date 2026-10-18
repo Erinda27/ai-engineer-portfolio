@@ -8,7 +8,7 @@
      click "Load invoice sample", click "Extract Invoice", open the validation log, then save
      a 1280×800 screenshot as apps/extractor/docs/screenshot.png. -->
 
-**Live demo:** _coming soon_ <!-- replace with your Vercel URL -->
+**Live demo:** [ai-portfolio-extractor.vercel.app](https://ai-portfolio-extractor.vercel.app)
 
 ## Features
 
