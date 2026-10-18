@@ -1,0 +1,30 @@
+{
+  "name": "@portfolio/ai",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared LLM client, demo-mode model, retries/timeouts, rate limiting and safety helpers.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "catalog:",
+    "ai": "catalog:",
+    "zod": "catalog:",
+    "@ai-sdk/provider": "4.0.29"
+  },
+  "devDependencies": {
+    "@portfolio/config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
