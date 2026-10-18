@@ -16,9 +16,11 @@ export interface ResolvedModel {
  */
 export function resolveModel(
   demo: DemoResponder,
-  opts: DemoModelOptions & { env?: Record<string, string | undefined> } = {},
+  opts: DemoModelOptions & { env?: Record<string, string | undefined>; modelId?: string } = {},
 ): ResolvedModel {
-  const config = getAIConfig(opts.env);
+  const base = getAIConfig(opts.env);
+  // Callers must validate `modelId` against an allow-list before passing it.
+  const config = opts.modelId ? { ...base, modelId: opts.modelId } : base;
   if (config.mode === "demo") {
     return { config, model: createDemoModel(demo, opts) };
   }
