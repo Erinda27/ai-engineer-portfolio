@@ -6,3 +6,4 @@ export * from "./model";
 export * from "./rate-limit";
 export * from "./request";
 export * from "./index";
+export * from "./structured";
