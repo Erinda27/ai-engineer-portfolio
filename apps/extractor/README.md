@@ -4,10 +4,6 @@
 
 ![Extractor screenshot](./docs/screenshot.png)
 
-<!-- To add the screenshot: `pnpm --filter @portfolio/extractor dev`, choose "Invoice",
-     click "Load invoice sample", click "Extract Invoice", open the validation log, then save
-     a 1280×800 screenshot as apps/extractor/docs/screenshot.png. -->
-
 **Live demo:** [ai-portfolio-extractor.vercel.app](https://ai-portfolio-extractor.vercel.app)
 
 ## Features

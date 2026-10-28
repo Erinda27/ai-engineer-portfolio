@@ -1,22 +1,29 @@
 /**
  * All personal content lives here so the site can be personalised by editing
- * one file. Replace every "Your Name"-style placeholder before publishing.
+ * one file. Optional fields (location, email, linkedin) are hidden when left out.
  */
-export const site = {
-  name: "Your Name",
+export const site: {
+  name: string;
+  role: string;
+  headline: string;
+  summary: string;
+  location?: string;
+  email?: string;
+  links: { github: string; linkedin?: string };
+  url: string;
+  repoUrl: string;
+} = {
+  name: "Erinda Simakaj",
   role: "AI Engineer",
   headline: "I build reliable, production-minded AI applications.",
   summary:
     "Full-stack AI engineer focused on retrieval-augmented generation, tool-using agents, structured extraction and evaluation. I care about the boring parts that make AI products trustworthy: tests, guardrails, observability and clear failure modes.",
-  location: "Your City, Country",
-  email: "you@example.com",
   links: {
-    github: "https://github.com/your-username",
-    linkedin: "https://www.linkedin.com/in/your-profile",
+    github: "https://github.com/Erinda27",
   },
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/your-username/ai-engineer-portfolio",
-} as const;
+  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/Erinda27/ai-engineer-portfolio",
+};
 
 export interface Project {
   slug: string;

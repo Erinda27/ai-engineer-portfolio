@@ -12,13 +12,13 @@ Each app is its own Vercel project. All five projects point at the same GitHub r
 
 Repeat for each row:
 
-| Vercel project name (suggested) | Root Directory        |
-| ------------------------------- | --------------------- |
-| `your-name-portfolio`           | `apps/portfolio`      |
-| `your-name-rag-chat`            | `apps/rag-chat`       |
-| `your-name-research-agent`      | `apps/research-agent` |
-| `your-name-extractor`           | `apps/extractor`      |
-| `your-name-eval-dashboard`      | `apps/eval-dashboard` |
+| Vercel project name           | Root Directory        |
+| ----------------------------- | --------------------- |
+| `ai-portfolio-site`           | `apps/portfolio`      |
+| `ai-portfolio-rag-chat`       | `apps/rag-chat`       |
+| `ai-portfolio-research-agent` | `apps/research-agent` |
+| `ai-portfolio-extractor`      | `apps/extractor`      |
+| `ai-portfolio-eval-dashboard` | `apps/eval-dashboard` |
 
 1. Vercel dashboard → **Add New… → Project** → import the repository.
 2. **Root Directory** → **Edit** → select the app folder from the table.
@@ -34,7 +34,7 @@ Repeat for each row:
 npm i -g vercel
 vercel login
 # from the repo root, once per app:
-vercel link --project your-name-rag-chat     # create or link the project
+vercel link --project ai-portfolio-rag-chat     # create or link the project
 # then set Root Directory in Project Settings → Build & Deployment → Root Directory = apps/rag-chat
 vercel env add ANTHROPIC_API_KEY production
 vercel deploy --prod
@@ -70,13 +70,13 @@ All API routes use the **Node.js runtime**: the agent needs `node:dns`, and unpd
 
 ## 5. After the first deploy: checklist
 
-- [ ] Copy each production URL (e.g. `https://your-name-rag-chat.vercel.app`).
-- [ ] In the **portfolio** project, set `NEXT_PUBLIC_RAG_CHAT_URL`, `NEXT_PUBLIC_RESEARCH_AGENT_URL`, `NEXT_PUBLIC_EXTRACTOR_URL`, `NEXT_PUBLIC_EVAL_DASHBOARD_URL` and `NEXT_PUBLIC_SITE_URL`, then redeploy.
-- [ ] In each demo project, set `NEXT_PUBLIC_PORTFOLIO_URL` (and `NEXT_PUBLIC_REPO_URL` if the repo is public), then redeploy.
-- [ ] Replace `_coming soon_` in the root `README.md` table and in each `apps/*/README.md` "Live demo" line.
-- [ ] Add screenshots: each app README has a comment explaining how. Save them as `apps/<app>/docs/screenshot.png`.
-- [ ] Replace placeholders: `Your Name`, email and links in `apps/portfolio/src/content/site.ts`, the root README header, and `LICENSE`.
-- [ ] Open each demo and run the sample flow. Check that the header badge says **Live** (green) and not **Demo mode**.
+- [x] Copy each production URL (e.g. `https://ai-portfolio-rag-chat.vercel.app`).
+- [x] In the **portfolio** project, set `NEXT_PUBLIC_RAG_CHAT_URL`, `NEXT_PUBLIC_RESEARCH_AGENT_URL`, `NEXT_PUBLIC_EXTRACTOR_URL`, `NEXT_PUBLIC_EVAL_DASHBOARD_URL` and `NEXT_PUBLIC_SITE_URL`, then redeploy.
+- [x] In each demo project, set `NEXT_PUBLIC_PORTFOLIO_URL` (and `NEXT_PUBLIC_REPO_URL` if the repo is public), then redeploy.
+- [x] Replace `_coming soon_` in the root `README.md` table and in each `apps/*/README.md` "Live demo" line.
+- [x] Add screenshots, saved as `apps/<app>/docs/screenshot.png`.
+- [x] Replace placeholders: name and links in `apps/portfolio/src/content/site.ts`, the root README header, and `LICENSE` (now Erinda Simakaj).
+- [ ] Open each demo and run the sample flow. Check that the header badge says **Live** (green) and not **Demo mode**. (rag-chat and research-agent have `ANTHROPIC_API_KEY` set; extractor and eval-dashboard still need it.)
 - [ ] Optional: add a custom domain to the portfolio project.
 
 ## 6. Troubleshooting

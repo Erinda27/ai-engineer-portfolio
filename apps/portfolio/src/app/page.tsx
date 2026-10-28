@@ -17,7 +17,7 @@ export default function Home() {
     name: site.name,
     jobTitle: site.role,
     url: site.url,
-    sameAs: [site.links.github, site.links.linkedin],
+    sameAs: [site.links.github, site.links.linkedin].filter(Boolean),
   };
 
   return (
@@ -70,7 +70,7 @@ export default function Home() {
             About
           </h2>
           <p className="text-muted-foreground mt-4 max-w-3xl leading-7">{site.summary}</p>
-          <p className="text-muted-foreground mt-2 text-sm">{site.location}</p>
+          {site.location && <p className="text-muted-foreground mt-2 text-sm">{site.location}</p>}
         </section>
 
         <section id="projects" className="scroll-mt-20 py-12" aria-labelledby="projects-title">
@@ -113,15 +113,23 @@ export default function Home() {
             Contact
           </h2>
           <p className="text-muted-foreground mt-4">
-            Open to AI engineering roles. The fastest way to reach me is email.
+            Open to AI engineering roles.{" "}
+            {site.email ? "The fastest way to reach me is email." : "Reach me through GitHub."}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href={`mailto:${site.email}`} className={buttonVariants()}>
-              <Mail aria-hidden /> {site.email}
+            {site.email && (
+              <a href={`mailto:${site.email}`} className={buttonVariants()}>
+                <Mail aria-hidden /> {site.email}
+              </a>
+            )}
+            <a href={site.links.github} className={buttonVariants({ variant: site.email ? "outline" : "default" })}>
+              <GithubIcon className="size-4" /> GitHub
             </a>
-            <a href={site.links.linkedin} className={buttonVariants({ variant: "outline" })}>
-              LinkedIn
-            </a>
+            {site.links.linkedin && (
+              <a href={site.links.linkedin} className={buttonVariants({ variant: "outline" })}>
+                LinkedIn
+              </a>
+            )}
           </div>
         </section>
       </main>

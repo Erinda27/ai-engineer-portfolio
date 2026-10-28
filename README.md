@@ -1,10 +1,10 @@
-# Your Name: AI Engineer Portfolio
+# Erinda Simakaj: AI Engineer Portfolio
 
 > Production-minded AI applications: retrieval, agents, structured outputs and evaluation. Every one is tested, deployed and built to fail safely.
 
-**Portfolio site:** [ai-portfolio-site-tau.vercel.app](https://ai-portfolio-site-tau.vercel.app) · **LinkedIn:** [your-profile](https://www.linkedin.com/in/your-profile) · **Email:** you@example.com
+**Author:** Erinda Simakaj · **GitHub:** [@Erinda27](https://github.com/Erinda27) · **Portfolio site:** [ai-portfolio-site-tau.vercel.app](https://ai-portfolio-site-tau.vercel.app)
 
-<!-- Replace "Your Name", the links above and the live demo URLs below after deploying (see DEPLOYMENT.md). -->
+![Portfolio site screenshot](apps/portfolio/docs/screenshot.png)
 
 ## Projects
 

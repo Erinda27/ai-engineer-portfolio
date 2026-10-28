@@ -4,9 +4,6 @@
 
 ![Portfolio screenshot](./docs/screenshot.png)
 
-<!-- To add the screenshot: run `pnpm dev`, open http://localhost:3000, take a full-width
-     screenshot (1280×800 works well), save it as apps/portfolio/docs/screenshot.png. -->
-
 **Live demo:** [ai-portfolio-site-tau.vercel.app](https://ai-portfolio-site-tau.vercel.app)
 
 ## Features
@@ -44,7 +41,7 @@ cp apps/portfolio/.env.example apps/portfolio/.env.local   # optional
 pnpm --filter @portfolio/site dev                          # http://localhost:3000
 ```
 
-Then edit `src/content/site.ts` and replace every placeholder (`Your Name`, email, links, summary).
+Then edit `src/content/site.ts` and update your name, links and summary (email, LinkedIn and location are optional and hidden when left out).
 
 ## Environment variables
 

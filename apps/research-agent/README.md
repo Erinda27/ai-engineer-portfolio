@@ -4,10 +4,6 @@
 
 ![Research agent screenshot](./docs/screenshot.png)
 
-<!-- To add the screenshot: `pnpm --filter @portfolio/research-agent dev`, run
-     "Who designed the Eiffel Tower and when was it completed?", expand a tool result,
-     and save a 1280×800 screenshot as apps/research-agent/docs/screenshot.png. -->
-
 **Live demo:** [ai-portfolio-research-agent.vercel.app](https://ai-portfolio-research-agent.vercel.app)
 
 ## Features

@@ -4,10 +4,6 @@
 
 ![Eval dashboard screenshot](./docs/screenshot.png)
 
-<!-- To add the screenshot: `pnpm --filter @portfolio/eval-dashboard dev`, click "Run suite" twice
-     (switch the model between runs in live mode), then save a full-page 1280px-wide screenshot as
-     apps/eval-dashboard/docs/screenshot.png. -->
-
 **Live demo:** [ai-portfolio-eval-dashboard.vercel.app](https://ai-portfolio-eval-dashboard.vercel.app)
 
 ## Features
