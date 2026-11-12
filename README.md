@@ -20,7 +20,7 @@
 
 Every demo works **without an API key**: it switches to a clearly labelled demo mode, which keeps the demos free to host and lets the tests run deterministically.
 
-## What a reviewer should look at
+## Technical highlights
 
 - **Safety engineering:** SSRF protection pinned to the actual connection, which defeats DNS rebinding ([`ssrf.ts`](apps/research-agent/src/lib/ssrf.ts), [`safe-fetch.ts`](apps/research-agent/src/server/safe-fetch.ts)). Prompt-injection fencing for untrusted content ([`untrusted.ts`](packages/ai/src/untrusted.ts)). Upload byte-sniffing, rate limiting, body caps.
 - **Reliability patterns:** validation-feedback retries ([`structured.ts`](packages/ai/src/structured.ts)), friendly error mapping that never leaks provider messages ([`errors.ts`](packages/ai/src/errors.ts)), timeouts with real cancellation, and agent step limits with tools disabled on the final step.
